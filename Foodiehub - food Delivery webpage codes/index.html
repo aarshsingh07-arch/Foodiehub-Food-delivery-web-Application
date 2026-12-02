@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FoodieHub – Food Delivery</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="bar">
+<button class="logo" onclick="go('home')" aria-label="FoodieHub home">Foodie<span>Hub</span></button>
+<div class="sb"><input id="q" type="search" placeholder="Search dishes, e.g. paneer" aria-label="Search food" oninput="S.q=this.value;if(S.v!=='home'&&S.v!=='menu')S.v='home';draw()"></div>
+<button class="cartbtn" onclick="go('cart')" aria-label="Open cart">Cart<span class="badge" id="bd">0</span></button>
+</div></header>
+<main id="app"></main>
+<footer>FoodieHub is a demo project. Orders are simulated and no payment is taken.</footer>
+<div class="toast" id="ts" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
